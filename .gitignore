@@ -1,0 +1,8 @@
+.env
+node_modules/
+dist/
+.vite/
+*.js.map
+*.tsbuildinfo
+.azure/
+local.settings.json

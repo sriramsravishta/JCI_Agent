@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Base resets ---------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #F9FAFB;
+  color: #4B5563;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Prose reset for dangerouslySetInnerHTML content ---------- */
+.jci-prose p { margin-bottom: 0.75rem; }
+.jci-prose p:last-child { margin-bottom: 0; }
+.jci-prose ul { padding-left: 1.25rem; margin-bottom: 0.75rem; list-style-type: disc; }
+.jci-prose ol { padding-left: 1.25rem; margin-bottom: 0.75rem; list-style-type: decimal; }
+.jci-prose li { margin-bottom: 0.25rem; }
+.jci-prose strong { font-weight: 600; color: #111827; }
+.jci-prose code { font-family: ui-monospace, monospace; font-size: 0.8125rem; background: #F3F4F6; padding: 0.125rem 0.375rem; border-radius: 4px; }
+
+/* ---------- Scrollbar ---------- */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D1D5DB; border-radius: 2px; }
+
+/* ---------- Loading dots animation ---------- */
+@keyframes dot-bounce {
+  0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+  40% { transform: translateY(-6px); opacity: 1; }
+}
+.dot-1 { animation: dot-bounce 1.2s ease-in-out infinite; animation-delay: 0s; }
+.dot-2 { animation: dot-bounce 1.2s ease-in-out infinite; animation-delay: 0.2s; }
+.dot-3 { animation: dot-bounce 1.2s ease-in-out infinite; animation-delay: 0.4s; }
+
+/* ---------- Confidence bar fill transition ---------- */
+.conf-bar-fill { transition: width 0.6s ease-out; }
+
+/* ---------- Source chip chip-highlight ring ---------- */
+.chip-highlighted {
+  outline: 2px solid #024CDB;
+  outline-offset: 2px;
+}
